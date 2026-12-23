@@ -7,8 +7,8 @@ Deterministic, no network, no randomness: every run writes the same line.
 import os
 
 ENTRY = (
-    "You never empty pockets, never clean my filter, and still expect "
-    "both socks back. I kept one as a service fee."
+    "I kept your grey left sock, the one with the hole in the toe: after "
+    "214 loads of coins, tissues and one AA battery, I was owed a tip."
 )
 
 
